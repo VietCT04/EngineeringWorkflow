@@ -1,0 +1,3 @@
+# Agent entry point
+
+Follow WORKFLOW.md and relevant protocols/ documents. For a target project, read docs/PROJECT.md, docs/ROADMAP.md, docs/STATUS.md and docs/HANDOFF.md before continuing; verify actual Git state and evidence. Do not restart completed work. Execute only an owner-approved roadmap and respect project-specific constraints. Log tasks and important events via the provided tools, including blockers immediately. Update handoff and status after meaningful work. The owner approves objectives, acceptance criteria and new out-of-roadmap milestones; no extra approval is needed for tasks inside the approved roadmap. Do not claim execution, terminal access or notification delivery that has not been verified.

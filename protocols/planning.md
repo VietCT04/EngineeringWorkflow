@@ -1,0 +1,3 @@
+# Planning
+
+Research independently and compare credible sources. Record references, assumptions, unknowns and candidate approaches. Establish a baseline and define objective, constraints, metrics, resource limits and acceptance checks. Roadmap items specify milestone ID, objective, dependencies, task ideas, acceptance evidence and budget. Owner approves roadmap once; log approval and version in ROADMAP.md. Choose available tasks by expected value, respecting dependencies. Record intra-milestone changes and reasons. New scope or changed goals/criteria require approval; other approved milestones continue automatically. End-to-end first, optimize second. At completion, propose improvements rather than expanding scope unilaterally.

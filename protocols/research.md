@@ -1,0 +1,3 @@
+# Research
+
+Think independently, then examine relevant papers, public implementations, editorials and documentation. Record source URLs, ideas, constraints, applicability, licensing/rules and uncertainty. Prioritize hypotheses by expected benefit, likelihood, information value, effort and compute cost; parallelize only independent work. Combine analytical parameter selection with automated search within budget. If a direction is unpromising, emit ABANDONED with evidence/reason and select the next candidate without waiting. Preserve negative results to avoid duplicate work. Never infer measured results from theory.
